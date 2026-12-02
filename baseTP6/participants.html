@@ -1,0 +1,27 @@
+---
+layout: default
+title: Participants
+---
+<section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Participants</h1><p class="lead mb-0">Retrouvez la liste des intervenants de la journée.</p></div></section>
+<section class="container py-5">
+   <!-- TODO : parcourir les intervenants -->
+   {% for participant in site.data.participants %}
+   <article class="speaker-card d-flex flex-column flex-md-row gap-3">
+      <div class="speaker-photo">
+         <!-- TODO : afficher la photo de l'intervenant -->
+         <img src="{{ participant.photo }}" alt="Photo de {{ participant.name }}" class="img-fluid rounded-circle">
+      </div>
+      <div class="flex-grow-1">
+         <h2 class="h5 section-title">
+            <!-- TODO : afficher le nom de l'intervenant -->
+            {{ participant.name }}
+         </h2>
+         <p class="text-secondary small">
+            <!-- TODO : afficher la biographie de l'intervenant -->
+            {{ participant.bio }}
+         </p>
+      </div>
+   </article>
+   {% endfor %}
+   <!-- Fin TODO : parcourir les intervenants -->
+</section>  

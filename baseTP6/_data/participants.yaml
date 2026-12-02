@@ -1,0 +1,11 @@
+- name: Moussa Kandjoura
+  email: "moussa.kandjoura@universite-paris.fr"
+  role: "Etudiant Master 2"
+  affiliation: "Université de Paris"
+  track: "Images et géométrie"
+
+- name: Issa Sow
+  email: "issa.sow@universite-paris.fr"
+  role: "Etudiant Master 2"
+  affiliation: "Université Lumière Lyon 2"
+  track: "Images et géométrie"
